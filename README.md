@@ -22,7 +22,7 @@
 - 🎓 **Education**: Dept. of Smart Content, Pyeongtaek University
 - 🦁 **Activity**: LIKE LION 14th Organizer & Frontend Education Team Lead (Git/GitHub, React curriculum)
 - 💡 **Interest**: Web Frontend, Backend API Architecture, AI Service Integration, Algorithms
-- 🧩 **Problem Solving**: solved.ac Silver 2 (C++, JavaScript)
+- 🧩 **Problem Solving**: solved.ac Silver 2 (C,C++)
 
 ---
 
